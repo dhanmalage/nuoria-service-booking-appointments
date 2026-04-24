@@ -1,0 +1,75 @@
+# Copyright (C) 2025 Dhan Malage
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Quick Appointments – Easy Service Booking & Scheduling - Nuoria 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nuoria-service-booking-appointments\n"
+"POT-Creation-Date: 2025-12-06 16:35:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2025-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: en_US\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: nuoria-service-booking-appointments.php:202
+msgid "Plugin Activation Failed"
+msgstr ""
+
+#: nuoria-service-booking-appointments.php:203
+msgid "Appointment Booking by Nuoria could not create the required database tables."
+msgstr ""
+
+#: nuoria-service-booking-appointments.php:204
+msgid "This usually happens when your WordPress database user does not have CREATE TABLE permissions."
+msgstr ""
+
+#: nuoria-service-booking-appointments.php:205
+msgid "Please contact your hosting provider to grant the necessary database permissions."
+msgstr ""
+
+#: nuoria-service-booking-appointments.php:206
+msgid "Return to Plugins"
+msgstr ""
+
+#: nuoria-service-booking-appointments.php:207
+msgid "Plugin Activation Failed"
+msgstr ""
+
+#: nuoria-service-booking-appointments.php:282
+msgid "Appointment Booking database updated successfully!"
+msgstr ""
+
+#: nuoria-service-booking-appointments.php:293
+msgid "Appointment Booking database migration failed. Please try deactivating and reactivating the plugin."
+msgstr ""
+
+#: nuoria-service-booking-appointments.php:304
+msgid "Appointment Booking by Nuoria has been deactivated."
+msgstr ""
+
+#: nuoria-service-booking-appointments.php:305
+msgid "Required database tables are missing. This usually happens when the plugin activation failed."
+msgstr ""
+
+#: nuoria-service-booking-appointments.php:307
+msgid "To fix this issue:"
+msgstr ""
+
+#: nuoria-service-booking-appointments.php:310
+msgid "Make sure your WordPress database user has CREATE TABLE permissions"
+msgstr ""
+
+#: nuoria-service-booking-appointments.php:311
+msgid "Try activating the plugin again from the Plugins page"
+msgstr ""
+
+#: nuoria-service-booking-appointments.php:312
+msgid "If the problem persists, contact your hosting provider"
+msgstr ""
+
+#: nuoria-service-booking-appointments.php:332
+msgid "Customer"
+msgstr ""
