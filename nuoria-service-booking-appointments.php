@@ -2,7 +2,7 @@
 /*
  * Plugin Name: Nuoria – Service Booking & Appointments
  * Description: A powerful and easy-to-use appointment booking and scheduling calendar for WordPress. Manage appointments, reservations, and client bookings effortlessly with an intuitive interface.
- * Version: 1.6.1
+ * Version: 1.6.2
  * Requires at least: 5.2
  * Requires PHP: 7.0
  * Author: Dhan
