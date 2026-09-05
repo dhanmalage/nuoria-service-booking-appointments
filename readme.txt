@@ -3,9 +3,9 @@ Contributors: punsisi
 Donate link: https://buymeacoffee.com/dhanmalage
 Tags: appointments, booking, appointment booking, service booking, booking system
 Requires at least: 5.2
-Tested up to: 7.0
-Stable tag: 1.6.2
-Requires PHP: 7.0
+Tested up to: 7.1
+Stable tag: 1.6.3
+Requires PHP: 7.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -145,6 +145,9 @@ Yes! The plugin has native integration with:
 
 
 == Changelog ==
+
+= 1.6.3 =
+* Tested compatibility with WordPress 7.1.
 
 = 1.6.2 =
 * Tested compatibility with WordPress 7.0.
